@@ -1,0 +1,15 @@
+.venv
+__pycache__
+*.pyc
+.git
+.idea
+.vscode
+
+models
+*.pt
+
+data/*.csv
+
+.neo4j
+
+.env

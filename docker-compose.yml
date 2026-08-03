@@ -1,0 +1,39 @@
+services:
+
+  fraud-api:
+    build: .
+
+    container_name: fraud-api
+
+    environment:
+      DATABASE_URL: postgresql://touqeer@host.docker.internal/fraud_detection
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - .:/app
+
+    command: >
+      uvicorn app.api.main:app
+      --host 0.0.0.0
+      --port 8000
+
+  fraud-dashboard:
+    build: .
+
+    container_name: fraud-dashboard
+
+    ports:
+      - "8501:8501"
+
+    volumes:
+      - .:/app
+
+    command: >
+      streamlit run app/dashboard/dashboard.py
+      --server.address=0.0.0.0
+      --server.port=8501
+
+    depends_on:
+      - fraud-api
