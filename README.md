@@ -226,7 +226,10 @@ images/
 Example:
 
 ```markdown
-![Dashboard](images/dashboard.png)
+# 💳 Financial Fraud Detection using Graph Neural Networks (GCN & GAT)
+
+![Banner](images/banner.png)
+
 ```
 
 ---
