@@ -10,6 +10,9 @@
 ![Neo4j](https://img.shields.io/badge/Neo4j-Graph_Database-brightgreen)
 
 ---
+<p align="center">
+  <img src="images/banner.png" alt="Financial Fraud Detection Banner" width="100%">
+</p>
 
 ## 📌 Project Overview
 
@@ -223,16 +226,7 @@ images/
 ├── neo4j.png
 ```
 
-Example:
 
-```markdown
-# 💳 Financial Fraud Detection using Graph Neural Networks (GCN & GAT)
-
-![Banner](images/banner.png)
-
-```
-
----
 
 # 🔮 Future Improvements
 
