@@ -13,12 +13,7 @@
 <p align="center">
   <img src="images/banner.png" alt="Financial Fraud Detection Banner" width="100%">
 </p>
-<p align="center">
-  <img src="images/dashboard.png" alt="Financial Fraud Detection Banner" width="100%">
-</p>
-<p align="center">
-  <img src="images/Customer info.png" alt="Financial Fraud Detection Banner" width="100%">
-</p>
+
 
 ## 📌 Project Overview
 
@@ -222,16 +217,24 @@ http://localhost:8501
 
 # 📷 Dashboard
 
-Add screenshots inside an **images** folder.
-
-```
-images/
-│
-├── dashboard.png
-├── swagger.png
-├── neo4j.png
-```
-
+<p align="center">
+  <img src="images/dashboard.png" alt="Financial Fraud Detection Banner" width="100%">
+</p>
+<p align="center">
+  <img src="images/Customer info.png" alt="Financial Fraud Detection Banner" width="100%">
+</p>
+<p align="center">
+  <img src="images/Customer_detction.png" alt="Financial Fraud Detection Banner" width="100%">
+</p>
+<p align="center">
+  <img src="images/swagger.png" alt="Financial Fraud Detection Banner" width="100%">
+</p>
+<p align="center">
+  <img src="images/transaction.png" alt="Financial Fraud Detection Banner" width="100%">
+</p>
+<p align="center">
+  <img src="images/visualisation.png" alt="Financial Fraud Detection Banner" width="100%">
+</p>
 
 
 # 🔮 Future Improvements
