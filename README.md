@@ -218,9 +218,6 @@ http://localhost:8501
 # 📷 Dashboard
 
 <p align="center">
-  <img src="images/dashboard.png" alt="Financial Fraud Detection Banner" width="100%">
-</p>
-<p align="center">
   <img src="images/Customer info.png" alt="Financial Fraud Detection Banner" width="100%">
 </p>
 <p align="center">
